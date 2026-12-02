@@ -6,15 +6,18 @@
 #         self.right = right
 class Solution:
     def kthSmallest(self, root: TreeNode | None, k: int) -> int:
-        arr=[]
+        smallest = None
+        count = 0
         def inorder(node):
-            if node is None:
-                return None
+            nonlocal count, smallest
+            if node is None or smallest is not None:
+                return
             inorder(node.left)
-            arr.append(node.val)
+            count += 1
+            if count == k:
+                smallest = node.val
+                return
             inorder(node.right)
         inorder(root)
-        n=len(arr)
-        ksmall=arr[k-1]
-        return ksmall
+        return smallest
         
