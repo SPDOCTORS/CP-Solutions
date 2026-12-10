@@ -5,13 +5,9 @@ for _ in range(t):
     a = list(map(int, input().split()))
 
     a.sort()
+    ans = a[0]
 
-    total = 0
-    ans = float('-inf')
-
-    for x in a:
-        current = x - total
-        ans = max(ans, current)
-        total += current
+    for i in range(1, n):
+        ans = max(ans, a[i] - a[i-1])
 
     print(ans)
