@@ -8,20 +8,20 @@ Codeforces, LeetCode, CSES, CodeChef &amp; GeeksforGeeks solutions, organized cl
 
 Synced automatically by SolveBase.
 
-**Total solved: 235**
+**Total solved: 236**
 
 ## Codeforces
 
 Solutions by [senthil._spain22](https://codeforces.com/profile/senthil._spain22), organized by difficulty rating.
 
-**Solved: 77**
+**Solved: 78**
 
 | Difficulty | Solved |
 | --- | --- |
 | [800](./codeforces/800) | 9 |
 | [900](./codeforces/900) | 25 |
 | [1000](./codeforces/1000) | 19 |
-| [1100](./codeforces/1100) | 9 |
+| [1100](./codeforces/1100) | 10 |
 | [Unrated](./codeforces/Unrated) | 15 |
 
 
