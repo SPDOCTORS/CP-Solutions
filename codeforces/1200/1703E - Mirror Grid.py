@@ -1,0 +1,23 @@
+
+t = int(input())
+
+for _ in range(t):
+    n = int(input())
+    grid = [list(map(int, input().strip())) for _ in range(n)]
+
+    ans = 0
+
+    for i in range(n // 2):
+        for j in range((n + 1) // 2):
+
+            ones = (
+                grid[i][j]
+                + grid[j][n - 1 - i]
+                + grid[n - 1 - i][n - 1 - j]
+                + grid[n - 1 - j][i]
+            )
+
+            zeros = 4 - ones
+            ans += min(zeros, ones)
+
+    print(ans)
